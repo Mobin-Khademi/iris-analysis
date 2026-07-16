@@ -3,9 +3,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 from scipy import stats
 
-
-
-
+# read the dataset
 df = pd.read_csv("../data/iris.data", header=None, names=["sl", "sw", "pl", "pw", "class"])
 
 
